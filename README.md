@@ -28,7 +28,7 @@
 </p>
 
 </details>
-<hr>
+
 <details>
   <summary>Interests</summary>
   <p>
@@ -38,7 +38,7 @@
     <b>+ Dream Journaling</b><br>
   </p>
 </details>
-
+<hr>
 Thanks for reading!
 
 <p align="center" width="100%">
