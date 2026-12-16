@@ -21,6 +21,7 @@
   I'm quite lax because I block people I don't like:<br>
   <b>+ Profic and any adjacent</b><br>
   <b>+ Radqueer</b><br>
+  <b>+ True crime community</b><br>
   <b>+ Minors</b><br>
   <b>+ and the obvious: BIGOTS!</b><br>
   Everyone else, unless something else comes up, are on good terms with me :⊃) <br>
