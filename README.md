@@ -8,7 +8,7 @@
 <hr>
 
 <h2 align="center" width="100%">
-  Welcome to the pony's Inner Mind...
+  My heads been in the stars!
 </h2>
 
 <p>
